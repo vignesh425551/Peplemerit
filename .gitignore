@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/
+.DS_Store
+*.json
+!doc_catalog.json
+eval_results.json
+audit_out.txt
+audit_utf8.txt
+audit_final.txt
+archive/
+tmp_*.py
+Chat_With_Document/__pycache__/
+Chat_With_Document/doc_catalog.json
